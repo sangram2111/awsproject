@@ -1,0 +1,9 @@
+project_name       = "logicworks"
+primary_region     = "us-east-1"
+secondary_region   = "us-west-2"
+github_owner       = "<your-github-username>"
+github_repo        = "<your-repo-name>"
+github_branch      = "main"
+github_token       = "<your-github-pat>"
+notification_email = "<your-email>"
+container_port     = 80
